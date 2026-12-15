@@ -27,6 +27,7 @@ checksum = "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
 [[package]]
 name = "advanced-table"
 version = "0.1.0"
+source = "git+https://github.com/A-Disruption/advanced-table.git#08f5caf11db3d833f8e3505cd5371d8a58d21fa9"
 dependencies = [
  "iced",
 ]
@@ -1392,6 +1393,7 @@ dependencies = [
 [[package]]
 name = "iced-native-frame"
 version = "0.1.0"
+source = "git+https://github.com/A-Disruption/iced-window-decorations.git#2970aa15bbdc47876b952184641eab4d7e2d0038"
 dependencies = [
  "iced",
  "windows-sys 0.101.0",
@@ -4226,6 +4228,7 @@ dependencies = [
 [[package]]
 name = "widgets"
 version = "0.1.0"
+source = "git+https://github.com/A-Disruption/widgets.git#e2673988cc435a5c4907cf9fc22ffc687897a4ab"
 dependencies = [
  "iced",
 ]

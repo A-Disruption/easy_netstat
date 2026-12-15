@@ -11,9 +11,9 @@ iced = { version = "0.15.0-dev", features = [
     "image",
     "svg",
 ] }
-widgets = { path = "../widgets", features = ["popover", "layer"]}
-advanced-table = { path = "../advanced-table" }
-iced-native-frame = { path = "../iced-window-decorations" }
+widgets = { git = "https://github.com/A-Disruption/widgets.git", features = ["popover", "layer"] }
+advanced-table = { git = "https://github.com/A-Disruption/advanced-table.git" }
+iced-native-frame = { git = "https://github.com/A-Disruption/iced-window-decorations.git" }
 sysinfo = { version = "0.40" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
